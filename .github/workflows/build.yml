@@ -22,7 +22,7 @@ jobs:
     strategy:
       matrix:
         os: [windows-latest]
-        python-version: [3.8]
+        python-version: [3.11]
         cibuildwheel-python-version: [3.11]  # 运行 cibuildwheel 的 Python 版本
     runs-on: ${{ matrix.os }}
 
